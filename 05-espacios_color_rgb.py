@@ -1,0 +1,18 @@
+import cv2
+img = cv2.imread("perritos.png")
+B,G,R = cv2.split(img)
+# B = cv2.split(img)
+# G = cv2.split(img)
+# R = cv2.split(img)
+img2 = cv2.merge((B,G,R))
+#generamos una ventana para estos canales
+cv2.namedWindow("RGB",cv2.WINDOW_NORMAL)
+cv2.namedWindow("B",cv2.WINDOW_NORMAL)
+cv2.namedWindow("G",cv2.WINDOW_NORMAL)
+cv2.namedWindow("R",cv2.WINDOW_NORMAL)
+cv2.imshow("RGB",img)
+cv2.imshow("B",B)
+cv2.imshow("G",G)
+cv2.imshow("R",R)
+cv2.waitKey()
+cv2.destroyAllWindows()
